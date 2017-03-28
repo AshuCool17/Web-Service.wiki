@@ -8,7 +8,11 @@ Whenever we share a contract/ code to the consumer, we do that through xml/JSON(
 Describes the web service in XML format that different technologies can understand.
 
 ## SOAP - Simple Object Access Protocol
-Language/format that is used to encode/decode messages
+Language/format that is used to encode/decode messages.
+Uses WSDL for service definition.
+
+## RESTful - Representational State Transfer
+No service definition or documentation exists.
 
 ## UDDI - Universal Description Discovery and Integration
 Yellow pages of Web Service.
@@ -19,6 +23,10 @@ Anyone wants to consume will query to this UDDI to fetch the WSDL.
 Conversion of a java object to a SOAP message.
 Depending upon the language, the SEI will be generated.
 
-## Stub and Skeleton
+## @Path - Specify a resource
 
-Stub and skeleton are counterparts in a web service setup. Skeleton belongs to service provider side and stub belongs to receiver side. At lower level stub and skeleton communicate with each other. From client side the business objects communicates with stub objects and stub takes the responsibility form the message and invoke the web service. Once the invoking is done, at service provider side, skeleton is the parallel object for stub and it receives the request message and understands it and passes on the information to service side business objects.
+4848 -  Default port of glassfish server
+https://localhost:4848/
+Starting/Stopping a glassfish server
+./asadmin start-domain
+./asadmin stop-domain
