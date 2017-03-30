@@ -25,8 +25,23 @@ Depending upon the language, the SEI will be generated.
 
 ## @Path - Specify a resource
 
-4848 -  Default port of glassfish server
-https://localhost:4848/
-Starting/Stopping a glassfish server
-./asadmin start-domain
-./asadmin stop-domain
+4848 -  Default port of glassfish server  
+https://localhost:4848/  
+
+Starting/Stopping a glassfish server  
+./asadmin start-domain  
+./asadmin stop-domain  
+
+* Annotate the class with @WebService to make a web service call in SOAP.  
+* Click on Endpoint under Application tab in Glassfish server. We can see that our wsdl is automatically created. Select the tester link and see the SOAP request & response.
+* Adding @WebMethod is optional
+
+* Service First - Write implementation first then generate WSDL.
+* Contract/Code First - Generate WSDL first then write implementation.  
+
+*WebMethod(exclude=true) ->Glassfish will not publish this as a web method and will be skipped  
+In a WSDL first approach, writing a throwaway Java classcan give a good starting point.  
+
+Two styles of Binding - DOCUMENT & RPC
+DOCUMENT - by default, schema gets generated in a different file, better for adding validation.  
+When RPC is used, no schema gets generated for types. Inline style, used for validation purpose.  
