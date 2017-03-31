@@ -39,9 +39,21 @@ Starting/Stopping a glassfish server
 * Service First - Write implementation first then generate WSDL.
 * Contract/Code First - Generate WSDL first then write implementation.  
 
-*WebMethod(exclude=true) ->Glassfish will not publish this as a web method and will be skipped  
+*WebMethod(exclude=true) ->Glassfish will not publish this as a web method and will be skipped.  
 In a WSDL first approach, writing a throwaway Java classcan give a good starting point.  
 
-Two styles of Binding - DOCUMENT & RPC
+Two styles of Binding - DOCUMENT & RPC  
 DOCUMENT - by default, schema gets generated in a different file, better for adding validation.  
 When RPC is used, no schema gets generated for types. Inline style, used for validation purpose.  
+
+| SOAP | REST |
+| --------- | ------- |
+| SOAP is a protocol. |	REST is an architectural style.|
+| Simple Object Access Protocol. | REpresentational State Transfer.|
+| SOAP can't use REST because it is a protocol. | REST can use SOAP web services because it is a concept and can use any protocol like HTTP, SOAP.|
+| SOAP uses services interfaces to expose the business logic. | REST uses URI to expose business logic.|
+| JAX-WS is the java API for SOAP web services. | JAX-RS is the java API for RESTful web services.|
+| SOAP defines standards to be strictly followed. | REST does not define too much standards like SOAP.|
+| SOAP requires more bandwidth and resource than REST. | REST requires less bandwidth and resource than SOAP.|
+| SOAP defines its own security. | RESTful web services inherits security measures from the underlying transport.|
+| SOAP permits XML data format only. | REST permits different data format such as Plain text, HTML, XML, JSON etc.|
